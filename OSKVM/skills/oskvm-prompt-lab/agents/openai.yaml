@@ -1,0 +1,4 @@
+interface:
+  display_name: "OSKVM Prompt Lab"
+  short_description: "Create and test desktop-control prompts"
+  default_prompt: "Use $oskvm-prompt-lab to draft, critique, synthesize, and test an OSKVM prompt."

@@ -1,0 +1,5 @@
+# Local configuration and runtime state
+**/.env*
+**/.runtime/
+**/__pycache__/
+*.pyc

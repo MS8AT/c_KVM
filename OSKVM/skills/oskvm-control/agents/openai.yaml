@@ -1,0 +1,4 @@
+interface:
+  display_name: "OSKVM Control"
+  short_description: "Ground and verify Windows actions through OSKVM"
+  default_prompt: "Use $oskvm-control to inspect the current Windows desktop and perform only visually grounded, verified actions."

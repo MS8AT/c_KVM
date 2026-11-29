@@ -1,0 +1,14 @@
+services:
+  picoclaw-launcher:
+    image: docker.io/sipeed/picoclaw:launcher
+    container_name: picoclaw-desktop-poc
+    restart: unless-stopped
+    environment:
+      PICOCLAW_GATEWAY_HOST: 0.0.0.0
+    ports:
+      - "127.0.0.1:18800:18800"
+      - "127.0.0.1:18790:18790"
+    volumes:
+      - "${OSKVM_DATA_DIR:?Set OSKVM_DATA_DIR with Start-PicoClaw.ps1}:/root/.picoclaw"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

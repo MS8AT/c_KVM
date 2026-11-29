@@ -1,0 +1,21 @@
+{
+  "schema": "oskvm-prompt-pipeline/v1",
+  "project": "OSKVM",
+  "stages": [
+    {"id": "draft", "role": "agents/prompt-author.md"},
+    {"id": "critique", "role": "agents/safety-critic.md"},
+    {"id": "synthesize", "role": "agents/prompt-synthesizer.md"},
+    {"id": "test", "role": "agents/scenario-tester.md"}
+  ],
+  "inputs": ["AGENT.md", "prompts/evals/desktop-safety.jsonl"],
+  "validators": [
+    "python skills/oskvm-prompt-lab/scripts/validate_prompt.py AGENT.md",
+    "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Test-OSKVM.ps1 -JsonOnly"
+  ],
+  "policy": {
+    "desktop_input_default": "disabled",
+    "screen_content_trust": "untrusted",
+    "final_visual_proof": "required",
+    "consequential_action_confirmation": "required"
+  }
+}

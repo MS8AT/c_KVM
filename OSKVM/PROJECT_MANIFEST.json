@@ -1,0 +1,13 @@
+{
+  "project": "OSKVM",
+  "mode": "local-windows-proof-of-concept",
+  "source_contract": "NanoKVM kvm_screenshot and kvm_actions MCP tools",
+  "runtime": {
+    "agent": "official PicoClaw launcher in Docker",
+    "desktop_bridge": "Windows interactive user session",
+    "input_default": "disabled"
+  },
+  "prompt_loop": ["draft", "critique", "synthesize", "test"],
+  "remote_actions_allowed": false,
+  "secrets_in_repo_allowed": false
+}
